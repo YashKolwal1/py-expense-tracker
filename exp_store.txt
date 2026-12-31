@@ -1,0 +1,84 @@
+Expense Name: Lunch
+Expense Amount: 150$
+Expense Category: Food
+Expense Date: 20-10-2026
+Expense Name: Petrol
+Expense Amount: 700$
+Expense Category: Transport
+Expense Date: 21-10-2026
+Expense Name: Movie Ticket
+Expense Amount: 300$
+Expense Category: Entertainment
+Expense Date: 22-10-2026
+Expense Name: Groceries
+Expense Amount: 950$
+Expense Category: Shopping
+Expense Date: 23-10-2026
+Expense Name: Lunch
+Expense Amount: 180$
+Expense Category: Food
+Expense Date: 24-10-2026
+Expense Name: Internet Bill
+Expense Amount: 599$
+Expense Category: Utilities
+Expense Date: 25-10-2026
+Expense Name: College Notebook
+Expense Amount: 120$
+Expense Category: Education
+Expense Date: 26-10-2026
+Expense Name: Lunch
+Expense Amount: 130$
+Expense Category: Food
+Expense Date: 27-10-2026
+Expense Name: New Backpack
+Expense Amount: 1100$
+Expense Category: Shopping
+Expense Date: 28-10-2026
+Expense Name: Auto Fare
+Expense Amount: 90$
+Expense Category: Transport
+Expense Date: 29-10-2026
+Expense Name: Lunch
+Expense Amount: 200$
+Expense Category: Food
+Expense Date: 30-10-2026
+Expense Name: Birthday Decoration
+Expense Amount: 450$
+Expense Category: Gifts
+Expense Date: 31-10-2026
+Expense Name: Mobile Recharge
+Expense Amount: 349$
+Expense Category: Utilities
+Expense Date: 01-11-2026
+Expense Name: Lunch
+Expense Amount: 160$
+Expense Category: Food
+Expense Date: 02-11-2026
+Expense Name: Online Course
+Expense Amount: 999$
+Expense Category: Education
+Expense Date: 03-11-2026
+Expense Name: Gym Membership
+Expense Amount: 1200$
+Expense Category: Fitness
+Expense Date: 04-11-2026
+Expense Name: Lunch
+Expense Amount: 140$
+Expense Category: Food
+Expense Date: 05-11-2026
+Expense Name: Weekend Trip
+Expense Amount: 3200$
+Expense Category: Travel
+Expense Date: 06-11-2026
+Expense Name: Shoes
+Expense Amount: 1800$
+Expense Category: Shopping
+Expense Date: 07-11-2026
+Expense Name: Restaurant Dinner
+Expense Amount: 850$
+Expense Category: Food
+Expense Date: 08-11-2026
+Expense Name: Lunch
+Expense Amount: 30$
+Expense Category: Dinner
+Expense Date: 12-11-2026
